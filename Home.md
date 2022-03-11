@@ -9,5 +9,8 @@ The application provides the users possibilities to:
 * Withdraw funds from a pond
 ![Navigation map](https://user-images.githubusercontent.com/32839179/157871619-ab64fb94-07e7-45f2-b2e2-7ee08c6f335d.png)
 
+## Integration with the protocol
+![Protocol integration](https://user-images.githubusercontent.com/32839179/157871666-6cd10d76-1880-4c34-a9cc-f6cc9ada4b15.png)
+
 ## How to use
 Follow the instructions in the [Readme file](https://github.com/growr-xyz/growr-protocol-app/blob/main/README.md)
