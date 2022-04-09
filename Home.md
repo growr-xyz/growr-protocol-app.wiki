@@ -13,4 +13,4 @@ The application provides the users possibilities to:
 ![Protocol integration](https://user-images.githubusercontent.com/32839179/157871666-6cd10d76-1880-4c34-a9cc-f6cc9ada4b15.png)
 
 ## How to use
-Follow the instructions in the [Readme file](https://github.com/growr-xyz/growr-protocol-app/blob/main/README.md)
+Follow the instructions in the [Readme file](https://github.com/growr-xyz/growr-protocol-app/blob/staging/README.md)
